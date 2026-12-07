@@ -1,23 +1,13 @@
 {
-  "updatedAt": "2026-12-07T01:44:47.275703+00:00",
+  "updatedAt": "2026-12-07T11:01:16.328208+00:00",
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sZ3ZhMWdaSmZZUk5tWFowaV96cHVJSFN0dEdSVE5pUFhtQXZEZGdTU3djWG1oU25uem4xNGlxTzdsdFp0UV9KZS1ERDVaeEh4ZFpUSDNYd2xnSUREUGJ6N09XNmF2TGpNX3hnZjlReFZIWGctRkh5YldOdw?oc=5",
       "title": "Xperia 1 VIII（XQ-GE44） 購入 | Xperia™ スマートフォン（SIMフリー） - ソニーストア",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sZ3ZhMWdaSmZZUk5tWFowaV96cHVJSFN0dEdSVE5pUFhtQXZEZGdTU3djWG1oU25uem4xNGlxTzdsdFp0UV9KZS1ERDVaeEh4ZFpUSDNYd2xnSUREUGJ6N09XNmF2TGpNX3hnZjlReFZIWGctRkh5YldOdw?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 00:23:48 GMT",
-      "timestamp": 1796430228.0,
+      "pubDate": "Sat, 05 Dec 2026 09:26:59 GMT",
+      "timestamp": 1796462819.0,
       "description": "Xperia 1 VIII（XQ-GE44） 購入 | Xperia™ スマートフォン（SIMフリー）&nbsp;&nbsp;ソニーストア",
-      "feedId": "product",
-      "feedName": "製品ニュース"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FOU52QWZ5S3RUY0pvUzlkSjVPN050a3JoMUh1eS10N2dFM2tVamc2Z1hWNlV4OHE3bTl1cXptR3plVnZzemQxS2ktYTk5cjRKZnBNR2dRcndCTlM4a0RvM01tRzFnbXVrR2g0clJOREx3WnNxMXQwRDFOcFg?oc=5",
-      "title": "星空フォト＆ムービーコンテスト2026 結果発表 - ソニーストア",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FOU52QWZ5S3RUY0pvUzlkSjVPN050a3JoMUh1eS10N2dFM2tVamc2Z1hWNlV4OHE3bTl1cXptR3plVnZzemQxS2ktYTk5cjRKZnBNR2dRcndCTlM4a0RvM01tRzFnbXVrR2g0clJOREx3WnNxMXQwRDFOcFg?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 17:46:38 GMT",
-      "timestamp": 1796406398.0,
-      "description": "星空フォト＆ムービーコンテスト2026 結果発表&nbsp;&nbsp;ソニーストア",
       "feedId": "product",
       "feedName": "製品ニュース"
     },
@@ -40,16 +30,6 @@
       "description": "真正性カメラソリューションの対象をフォトグラファー向けにも拡大、「Camera Verify」を提供開始 | ニュースリリース&nbsp;&nbsp;ソニーストア",
       "feedId": "product",
       "feedName": "製品ニュース"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Va215cjR5T2VwLVVmeHJ2LVFLTVh5dXFBQXNPZTVpNFdlaFl2d2V1U0d5MGVCSnRWeDZ6bk5BR3ZaWnQ3WERSV0ZsNU43U29GVGJpNlJXbExZbGJpVjNXSWlHMHRDb2w4SDNjRGVIZw?oc=5",
-      "title": "αcafe 撮影テクニックを学んで 投稿しよう！ - ソニーストア",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Va215cjR5T2VwLVVmeHJ2LVFLTVh5dXFBQXNPZTVpNFdlaFl2d2V1U0d5MGVCSnRWeDZ6bk5BR3ZaWnQ3WERSV0ZsNU43U29GVGJpNlJXbExZbGJpVjNXSWlHMHRDb2w4SDNjRGVIZw?oc=5",
-      "pubDate": "Fri, 20 Nov 2026 09:27:53 GMT",
-      "timestamp": 1795166873.0,
-      "description": "αcafe 撮影テクニックを学んで 投稿しよう！&nbsp;&nbsp;ソニーストア",
-      "feedId": "store",
-      "feedName": "ストア・イベント"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fRHotMXlhRjFVYUhPNUx0ODhjNldJeEwtMWVCc21Gbk05cGd5MUwweDJob1hSSjZ4Z2d1SG91MzY1VHZvNHV6ZTZzdkNaSXZiZ3pPcEd5eUxrSmMxTVVQR2tiSTNWcVdmcG1seFJR?oc=5",
@@ -282,6 +262,16 @@
       "feedName": "ストア・イベント"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xRjk4SjRuQmQ0elYxV09MNTFzd1gyanpmd0tsVVp0ZHpIZnZnZy1TenhDRTVqcS02aVZlZlF1VDU1bmNfdVlyM3VzOHdoNXd1TTNmb0FHelpEVnFSbmFYcTQwUQ?oc=5",
+      "title": "イベント情報 - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xRjk4SjRuQmQ0elYxV09MNTFzd1gyanpmd0tsVVp0ZHpIZnZnZy1TenhDRTVqcS02aVZlZlF1VDU1bmNfdVlyM3VzOHdoNXd1TTNmb0FHelpEVnFSbmFYcTQwUQ?oc=5",
+      "pubDate": "Fri, 13 Oct 2023 06:36:24 GMT",
+      "timestamp": 1697178984.0,
+      "description": "イベント情報&nbsp;&nbsp;ソニーストア",
+      "feedId": "store",
+      "feedName": "ストア・イベント"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1zdXlmWVpJam5tX2RtenNCSkxVMWVncFNuWGE3MG1BNEh5UXFqYnV4RnU5UFA5SVN6Z2FoT0s3aWo?oc=5",
       "title": "Xperia - ソニーストア",
       "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1zdXlmWVpJam5tX2RtenNCSkxVMWVncFNuWGE3MG1BNEh5UXFqYnV4RnU5UFA5SVN6Z2FoT0s3aWo?oc=5",
@@ -313,11 +303,21 @@
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04ZVYyNFB2N0k5b1l0a2JvS3Y2OFFOeWNfQWhQUmtDR3hVcGFnSFNWdFA4bkp3ZDVDMzVLUVRCazVoWEFObVlmTGItR2taRHlRLVdab2dBVVg?oc=5",
-      "title": "ソニーストアご利用感謝 ラッキー抽選会 | ソニーストアについて | ソニー - ソニーストア",
+      "title": "ソニーストアご利用感謝 ラッキー抽選会 - ソニーストア",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04ZVYyNFB2N0k5b1l0a2JvS3Y2OFFOeWNfQWhQUmtDR3hVcGFnSFNWdFA4bkp3ZDVDMzVLUVRCazVoWEFObVlmTGItR2taRHlRLVdab2dBVVg?oc=5",
       "pubDate": "Wed, 22 Feb 2023 03:51:08 GMT",
       "timestamp": 1677037868.0,
-      "description": "ソニーストアご利用感謝 ラッキー抽選会 | ソニーストアについて | ソニー&nbsp;&nbsp;ソニーストア",
+      "description": "ソニーストアご利用感謝 ラッキー抽選会&nbsp;&nbsp;ソニーストア",
+      "feedId": "product",
+      "feedName": "製品ニュース"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04ZVYyNFB2N0k5b1l0a2JvS3Y2OFFOeWNfQWhQUmtDR3hVcGFnSFNWdFA4bkp3ZDVDMzVLUVRCazVoWEFObVlmTGItR2taRHlRLVdab2dBVVg?oc=5",
+      "title": "ソニーストアご利用感謝 ラッキー抽選会 - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04ZVYyNFB2N0k5b1l0a2JvS3Y2OFFOeWNfQWhQUmtDR3hVcGFnSFNWdFA4bkp3ZDVDMzVLUVRCazVoWEFObVlmTGItR2taRHlRLVdab2dBVVg?oc=5",
+      "pubDate": "Wed, 22 Feb 2023 03:51:08 GMT",
+      "timestamp": 1677037868.0,
+      "description": "ソニーストアご利用感謝 ラッキー抽選会&nbsp;&nbsp;ソニーストア",
       "feedId": "store",
       "feedName": "ストア・イベント"
     },
