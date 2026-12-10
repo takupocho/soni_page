@@ -1,15 +1,35 @@
 {
-  "updatedAt": "2026-12-10T00:37:11.666266+00:00",
+  "updatedAt": "2026-12-10T15:04:19.141683+00:00",
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XelRaaHZRSEFUeFN6VjFVZ0Z5bW0xY3d3TUVBTm5Nem5uU1lGcVBBWFJsNThMTl9veDhFQXdlY0p5TGJOWUZPcHlZNTFHLUZSUnZPUmhOTUZfRl9Vb0JZcTJaT2dEZw?oc=5",
+      "title": "アップデート情報 - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XelRaaHZRSEFUeFN6VjFVZ0Z5bW0xY3d3TUVBTm5Nem5uU1lGcVBBWFJsNThMTl9veDhFQXdlY0p5TGJOWUZPcHlZNTFHLUZSUnZPUmhOTUZfRl9Vb0JZcTJaT2dEZw?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 07:08:56 GMT",
+      "timestamp": 1796886536.0,
+      "description": "アップデート情報&nbsp;&nbsp;ソニーストア",
+      "feedId": "store",
+      "feedName": "ストア・イベント"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sZ3ZhMWdaSmZZUk5tWFowaV96cHVJSFN0dEdSVE5pUFhtQXZEZGdTU3djWG1oU25uem4xNGlxTzdsdFp0UV9KZS1ERDVaeEh4ZFpUSDNYd2xnSUREUGJ6N09XNmF2TGpNX3hnZjlReFZIWGctRkh5YldOdw?oc=5",
       "title": "Xperia 1 VIII（XQ-GE44） 購入 | Xperia™ スマートフォン（SIMフリー） - ソニーストア",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sZ3ZhMWdaSmZZUk5tWFowaV96cHVJSFN0dEdSVE5pUFhtQXZEZGdTU3djWG1oU25uem4xNGlxTzdsdFp0UV9KZS1ERDVaeEh4ZFpUSDNYd2xnSUREUGJ6N09XNmF2TGpNX3hnZjlReFZIWGctRkh5YldOdw?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 22:12:13 GMT",
-      "timestamp": 1796767933.0,
+      "pubDate": "Tue, 08 Dec 2026 13:15:43 GMT",
+      "timestamp": 1796735743.0,
       "description": "Xperia 1 VIII（XQ-GE44） 購入 | Xperia™ スマートフォン（SIMフリー）&nbsp;&nbsp;ソニーストア",
       "feedId": "product",
       "feedName": "製品ニュース"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHR2pTanBuVVVmOTZXZURBSUl4a1ljZTNsTk0tRUg1VWRRNWNteEdXQnJyZ09JZ1A0YlE0b3NPbzluaFdvMEhwWEhXeFJsZXpOVklGbWJ6YUJoOHY5d0lwMXhETWU0T01adnc?oc=5",
+      "title": "αcafe 第16回スペシャルコンテスト - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHR2pTanBuVVVmOTZXZURBSUl4a1ljZTNsTk0tRUg1VWRRNWNteEdXQnJyZ09JZ1A0YlE0b3NPbzluaFdvMEhwWEhXeFJsZXpOVklGbWJ6YUJoOHY5d0lwMXhETWU0T01adnc?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 19:40:58 GMT",
+      "timestamp": 1796413258.0,
+      "description": "αcafe 第16回スペシャルコンテスト&nbsp;&nbsp;ソニーストア",
+      "feedId": "store",
+      "feedName": "ストア・イベント"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WcmZXWXJjTE9JN2lsWDUxNk5TTkRYN3J5S0pKcVNtVmlRNEthM1VjS2g0ODFYeGxPWVZBempjNmp2R0JtQkg2WnZFTnNJQUMtbXNEcVNXcXY3ZGd5eUNaZ2RiSzNiNDBL?oc=5",
@@ -40,6 +60,16 @@
       "description": "Video & TV SideView サポート Version 8.4.0 Android 版アップデートのお知らせ&nbsp;&nbsp;ソニーストア",
       "feedId": "camera_update",
       "feedName": "カメラ更新"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWMElTR2VyRFNuLXRjYzBDX3hUWmJJdmJhREY0R0hhbGRacC1jc2VOcFJoRjNhNmNraHktcjdSYzNOZm5Va0tYVHZZdU5YZ0FRR1ZSX3NEckdBVE9sc1VQbFRaalFsQQ?oc=5",
+      "title": "アップデート情報 - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWMElTR2VyRFNuLXRjYzBDX3hUWmJJdmJhREY0R0hhbGRacC1jc2VOcFJoRjNhNmNraHktcjdSYzNOZm5Va0tYVHZZdU5YZ0FRR1ZSX3NEckdBVE9sc1VQbFRaalFsQQ?oc=5",
+      "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "timestamp": 1795507200.0,
+      "description": "アップデート情報&nbsp;&nbsp;ソニーストア",
+      "feedId": "store",
+      "feedName": "ストア・イベント"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Va215cjR5T2VwLVVmeHJ2LVFLTVh5dXFBQXNPZTVpNFdlaFl2d2V1U0d5MGVCSnRWeDZ6bk5BR3ZaWnQ3WERSV0ZsNU43U29GVGJpNlJXbExZbGJpVjNXSWlHMHRDb2w4SDNjRGVIZw?oc=5",
@@ -132,14 +162,24 @@
       "feedName": "製品ニュース"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YWDEwaTlMY0ZKR3NXSmw2VEdhdnQzc18wZ1ZxQ3BYQS1OT0s5Y1ZlLTR6amZ6U3ZMVS1ZNHFHWUctSVlPZjA3dTNiM0VYbjFMMnBCd29oUVliYTdnMXdnVm1XWm91b3lidU1RSWlBeDFJVjRQdXp6Qw?oc=5",
+      "title": "WF-1000XM6 本体ソフトウェア アップデート手順（Ver 2.0.5）Android | ヘッドホン | ソニー - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YWDEwaTlMY0ZKR3NXSmw2VEdhdnQzc18wZ1ZxQ3BYQS1OT0s5Y1ZlLTR6amZ6U3ZMVS1ZNHFHWUctSVlPZjA3dTNiM0VYbjFMMnBCd29oUVliYTdnMXdnVm1XWm91b3lidU1RSWlBeDFJVjRQdXp6Qw?oc=5",
+      "pubDate": "Fri, 16 Oct 2026 03:38:25 GMT",
+      "timestamp": 1792121905.0,
+      "description": "WF-1000XM6 本体ソフトウェア アップデート手順（Ver 2.0.5）Android | ヘッドホン | ソニー&nbsp;&nbsp;ソニーストア",
+      "feedId": "support",
+      "feedName": "サポート・全般"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sRkpGdmZEVjROR19JS2FiaU84Q2huZ3pDdnAzb0h5LVNsN2kxcGRvY2k3ZkVKNktQaHJ4RmlUMi1Hd1JxVWc1V0tjTkljSWpuc09UUDZVcGY5OHJWOEVKLXJLX1JjRGFGQ29XSWVn?oc=5",
       "title": "Introducing Android 17 | ソニー - ソニーストア",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sRkpGdmZEVjROR19JS2FiaU84Q2huZ3pDdnAzb0h5LVNsN2kxcGRvY2k3ZkVKNktQaHJ4RmlUMi1Hd1JxVWc1V0tjTkljSWpuc09UUDZVcGY5OHJWOEVKLXJLX1JjRGFGQ29XSWVn?oc=5",
       "pubDate": "Fri, 11 Sep 2026 14:00:37 GMT",
       "timestamp": 1789135237.0,
       "description": "Introducing Android 17 | ソニー&nbsp;&nbsp;ソニーストア",
-      "feedId": "support",
-      "feedName": "サポート・全般"
+      "feedId": "product",
+      "feedName": "製品ニュース"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmbkdEN2pVY084NjdZaWplQmNuR3dhSTlvTEFfS2F1aU9JRlBBMm92a3ZIWjN5TmVKeFZIUUZMYUcyX3lIVkhOTXBRZnVUWHpONGxSa0JwX3pnRWFvWk43ekJoVG9jOG1icVVKSFln?oc=5",
@@ -148,6 +188,16 @@
       "pubDate": "Tue, 01 Sep 2026 09:02:41 GMT",
       "timestamp": 1788253361.0,
       "description": "カメラアップデートのすすめ&nbsp;&nbsp;ソニーストア",
+      "feedId": "support",
+      "feedName": "サポート・全般"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43YjZhcl9MNWdQN0NnbXBZbUJrZjNxbTlkbU13ZTRjX1JUWVJveXJ1UVZ5UmhVNkdjYnZXUl9SOVEzWXBwNUc1T25yZE53LTFtUEZQanVjQ210Zw?oc=5",
+      "title": "Xperia 1 VIII - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43YjZhcl9MNWdQN0NnbXBZbUJrZjNxbTlkbU13ZTRjX1JUWVJveXJ1UVZ5UmhVNkdjYnZXUl9SOVEzWXBwNUc1T25yZE53LTFtUEZQanVjQ210Zw?oc=5",
+      "pubDate": "Wed, 13 May 2026 02:07:25 GMT",
+      "timestamp": 1778638045.0,
+      "description": "Xperia 1 VIII&nbsp;&nbsp;ソニーストア",
       "feedId": "support",
       "feedName": "サポート・全般"
     },
@@ -208,6 +258,16 @@
       "pubDate": "Tue, 03 Mar 2026 04:56:44 GMT",
       "timestamp": 1772513804.0,
       "description": "Music Center for PC&nbsp;&nbsp;ソニーストア",
+      "feedId": "product",
+      "feedName": "製品ニュース"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSC1Hb05BYmNidUxkcl9tN05uVEh2aTgzWkJfaVVjWTk2c0JsWUVJUXJjNFVyel91SWI3ZlJ1bDMxQVY1RF8xVDE3Uy13S1A5MGxOY25FSmhsbUZBVGNDMHEyN3pRQUx2TmV3UFQ1YnlYQQ?oc=5",
+      "title": "Music Center for PC - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSC1Hb05BYmNidUxkcl9tN05uVEh2aTgzWkJfaVVjWTk2c0JsWUVJUXJjNFVyel91SWI3ZlJ1bDMxQVY1RF8xVDE3Uy13S1A5MGxOY25FSmhsbUZBVGNDMHEyN3pRQUx2TmV3UFQ1YnlYQQ?oc=5",
+      "pubDate": "Tue, 03 Mar 2026 04:56:44 GMT",
+      "timestamp": 1772513804.0,
+      "description": "Music Center for PC&nbsp;&nbsp;ソニーストア",
       "feedId": "support",
       "feedName": "サポート・全般"
     },
@@ -222,16 +282,6 @@
       "feedName": "カメラ更新"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNUNYRGZEM3RPaG9WWUFIcG9PU2tvSjQ3TmdCb0NPQ3dPak5IdWVWa1ZUcUE2WnA5NEZlbkJQbDMxb1NDbjFwS1RiVklScllySzl2S1RpX2RxaGp6NUNCYkp3eldWRDN1SFJpZXU1cF9aeHNXTzdNWGFSQ2g1U3B1T1Bn?oc=5",
-      "title": "WF-1000XM6 購入 | ヘッドホン - ソニーストア",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNUNYRGZEM3RPaG9WWUFIcG9PU2tvSjQ3TmdCb0NPQ3dPak5IdWVWa1ZUcUE2WnA5NEZlbkJQbDMxb1NDbjFwS1RiVklScllySzl2S1RpX2RxaGp6NUNCYkp3eldWRDN1SFJpZXU1cF9aeHNXTzdNWGFSQ2g1U3B1T1Bn?oc=5",
-      "pubDate": "Fri, 13 Feb 2026 02:50:45 GMT",
-      "timestamp": 1770951045.0,
-      "description": "WF-1000XM6 購入 | ヘッドホン&nbsp;&nbsp;ソニーストア",
-      "feedId": "product",
-      "feedName": "製品ニュース"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5fMmtQZXJMNzBMM3FoRFc2MHVodmFtVDVTeE95M3VtYmhwQ1ZFWEwyWlIzeGllU3BNZnkyNVJDa1kzemxUWXhiemVR?oc=5",
       "title": "ソニーストア 人気ランキング | ソニーストアについて | ソニー - ソニーストア",
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5fMmtQZXJMNzBMM3FoRFc2MHVodmFtVDVTeE95M3VtYmhwQ1ZFWEwyWlIzeGllU3BNZnkyNVJDa1kzemxUWXhiemVR?oc=5",
@@ -240,16 +290,6 @@
       "description": "ソニーストア 人気ランキング | ソニーストアについて | ソニー&nbsp;&nbsp;ソニーストア",
       "feedId": "store",
       "feedName": "ストア・イベント"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjb2dLLWttX2pKYURYc1lnT1c3S2x3TWxSdUFrYjc5ay1OQ1U3OGVteEFkN3VBU001TTV6WlIzMEVGNkJyOVp4eEozRXA1SkUySEVPYmxRcFRkeE9OZE9EUi1wbEg3LTQ?oc=5",
-      "title": "My Sonyキャンペーン | My Sony - ソニーストア",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjb2dLLWttX2pKYURYc1lnT1c3S2x3TWxSdUFrYjc5ay1OQ1U3OGVteEFkN3VBU001TTV6WlIzMEVGNkJyOVp4eEozRXA1SkUySEVPYmxRcFRkeE9OZE9EUi1wbEg3LTQ?oc=5",
-      "pubDate": "Thu, 03 Jul 2025 13:58:20 GMT",
-      "timestamp": 1751551100.0,
-      "description": "My Sonyキャンペーン | My Sony&nbsp;&nbsp;ソニーストア",
-      "feedId": "product",
-      "feedName": "製品ニュース"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxekJVVk01SHRMMm1jdVBtYW1nZVl4RFByWmtBY3BQeVpjUnVjQ0dRY25yaHQyZEhYQmxZU0lDU1ZEekZLd0hETE5nVXlZSEhoYV9qWjg0Mm1kaUl2MklLczgwNlBoZWZJaTA2dGlWMWRKWjFaY2c?oc=5",
@@ -292,16 +332,6 @@
       "feedName": "サポート・全般"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85bFRjYUFWUmlsZGlIV0EyNTB6MUt1bnZocWxPQ1U3R1lDcXA0MlhQcWdwRU8tRVZzcEZocnZBcmNta1p5TXpGT2dzbk91ejJqTzQtTjRXVlV6T0M5UWFPdENxWVJrS0I4dmg5S1NMdw?oc=5",
-      "title": "「6日目の子犬」シャインマスカットさん | Campione作品展 | αcafe αの写真投稿サイト - αcafe",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85bFRjYUFWUmlsZGlIV0EyNTB6MUt1bnZocWxPQ1U3R1lDcXA0MlhQcWdwRU8tRVZzcEZocnZBcmNta1p5TXpGT2dzbk91ejJqTzQtTjRXVlV6T0M5UWFPdENxWVJrS0I4dmg5S1NMdw?oc=5",
-      "pubDate": "Tue, 07 May 2024 03:20:53 GMT",
-      "timestamp": 1715052053.0,
-      "description": "「6日目の子犬」シャインマスカットさん | Campione作品展 | αcafe αの写真投稿サイト&nbsp;&nbsp;αcafe",
-      "feedId": "store",
-      "feedName": "ストア・イベント"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR0pwLUxVb29Gc0dHZlRXcE9adjRrWkF2Vk14ci1maEt4cjRZbm9feHpfdjFfYWhGOHYzRG1weFBlZWJpM1VFQ3dpOU9oWTZZcU05ckhYd0NMaXVfQzNkR053Tl9WMFJSbk5rajNyUWJIY0hVREs0SGVrUmtHSmRyY24tcTBsal9MMjZWdFNaZ1J2R3ZPblcwRWFpUQ?oc=5",
       "title": "アプリをアップデート（インストール）できない | よくある質問 | Windows アプリ | PC TV Plus - ソニーストア",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR0pwLUxVb29Gc0dHZlRXcE9adjRrWkF2Vk14ci1maEt4cjRZbm9feHpfdjFfYWhGOHYzRG1weFBlZWJpM1VFQ3dpOU9oWTZZcU05ckhYd0NMaXVfQzNkR053Tl9WMFJSbk5rajNyUWJIY0hVREs0SGVrUmtHSmRyY24tcTBsal9MMjZWdFNaZ1J2R3ZPblcwRWFpUQ?oc=5",
@@ -340,36 +370,6 @@
       "description": "ソフトウェアアップデートについて | 2021 | 使いかたマニュアル | ブルーレイディスク / DVDレコーダー | サポート・お問い合わせ&nbsp;&nbsp;ソニーストア",
       "feedId": "camera_update",
       "feedName": "カメラ更新"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81WHlfVks1T2dZU29vUTlSdzA1R2tzRElDNWQ2Y1BPUGpZdFhoSEhjM1JZWTJ0cjRYWmxPdVVWLWp1cFR2cjRIdFZDc0dGQ0kxak5Iag?oc=5",
-      "title": "社会福祉法人 明日へ向かって 様 - aibo",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81WHlfVks1T2dZU29vUTlSdzA1R2tzRElDNWQ2Y1BPUGpZdFhoSEhjM1JZWTJ0cjRYWmxPdVVWLWp1cFR2cjRIdFZDc0dGQ0kxak5Iag?oc=5",
-      "pubDate": "Fri, 26 Mar 2021 09:50:15 GMT",
-      "timestamp": 1616752215.0,
-      "description": "社会福祉法人 明日へ向かって 様&nbsp;&nbsp;aibo",
-      "feedId": "store",
-      "feedName": "ストア・イベント"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5samJKcmx0c2RCMk5KRFB6blBDQTJRNUtSZDRlVDJRWm84MDhOcjU2NWN4eFFmQThJT3RaRmJWS1h4SEVHdU9PV0QyQ29SeFE?oc=5",
-      "title": "ソニーストア店舗 採用情報 | ソニーストアについて | ソニー - ソニーストア",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5samJKcmx0c2RCMk5KRFB6blBDQTJRNUtSZDRlVDJRWm84MDhOcjU2NWN4eFFmQThJT3RaRmJWS1h4SEVHdU9PV0QyQ29SeFE?oc=5",
-      "pubDate": "Mon, 01 Jun 2020 05:42:20 GMT",
-      "timestamp": 1590990140.0,
-      "description": "ソニーストア店舗 採用情報 | ソニーストアについて | ソニー&nbsp;&nbsp;ソニーストア",
-      "feedId": "store",
-      "feedName": "ストア・イベント"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SSk5GRThheHNyTFhFaW1BQkFyWkdOUXhvUDlHLVdzZnZNTVBhdG9uVTBrUV9kVTRfb2VjU19WYWgtWXdJT3Q0YlFpb1FtXzdWbVJMZFJrVEdvcmEwZ3VvanpwWVE?oc=5",
-      "title": "パソコンでテレビ視聴、かんたんダビング「PC TV Plus (Lite)」 | 関連ソフトウェア - ソニーストア",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SSk5GRThheHNyTFhFaW1BQkFyWkdOUXhvUDlHLVdzZnZNTVBhdG9uVTBrUV9kVTRfb2VjU19WYWgtWXdJT3Q0YlFpb1FtXzdWbVJMZFJrVEdvcmEwZ3VvanpwWVE?oc=5",
-      "pubDate": "Mon, 01 Jul 2019 06:35:35 GMT",
-      "timestamp": 1561962935.0,
-      "description": "パソコンでテレビ視聴、かんたんダビング「PC TV Plus (Lite)」 | 関連ソフトウェア&nbsp;&nbsp;ソニーストア",
-      "feedId": "support",
-      "feedName": "サポート・全般"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPemNvbHZ6LWFYSUMyUlE5U3owQTJpR1lrYXZoUDZmRFZ5Z2dxeWVpdVRvVGFFbTBYYnpYTmc5VURIcnpoWld5a0pYenVOM1RfcGZfTlRQNlM0MEdXSEJzbFZteExhSXlrU1VHMkQ1dFpCbXNoNUxhRkNXTTFVSHZweEp3?oc=5",
@@ -422,12 +422,32 @@
       "feedName": "カメラ更新"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE95TmRYQ2dTdzBFNG9Va1NzY2FEb053NGMzdEN0bnJxRm4yUGdKbXhMakRxQ0pXSDFvakFjR0pUWW5mMW9vZ0ZGVVRB?oc=5",
-      "title": "ソニーストアの特典・サービス | ソニーストアについて | ソニー - ソニーストア",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE95TmRYQ2dTdzBFNG9Va1NzY2FEb053NGMzdEN0bnJxRm4yUGdKbXhMakRxQ0pXSDFvakFjR0pUWW5mMW9vZ0ZGVVRB?oc=5",
-      "pubDate": "Tue, 20 Sep 2016 09:45:20 GMT",
-      "timestamp": 1474364720.0,
-      "description": "ソニーストアの特典・サービス | ソニーストアについて | ソニー&nbsp;&nbsp;ソニーストア",
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PTVJ6RDhBanNUUVJlZVMzczEyeVk3M3J1TmxoQ3dta0pIZGkwby02SzB4Z1hCR0xWaGszc1RaNlBuZUJySHAzWGxLemtwRmpFTXc?oc=5",
+      "title": "アクセス・営業時間 - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PTVJ6RDhBanNUUVJlZVMzczEyeVk3M3J1TmxoQ3dta0pIZGkwby02SzB4Z1hCR0xWaGszc1RaNlBuZUJySHAzWGxLemtwRmpFTXc?oc=5",
+      "pubDate": "Fri, 28 Jul 2017 12:07:20 GMT",
+      "timestamp": 1501243640.0,
+      "description": "アクセス・営業時間&nbsp;&nbsp;ソニーストア",
+      "feedId": "store",
+      "feedName": "ストア・イベント"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ZeXVvbGxtNTNVNUJ5UnNGVFc4cTl6eWdOYlVFTmQ4eV9FdXJzS0JBTjc4S0FwTmNzVkJDbWE4VHByLUFFdnZVQUFB?oc=5",
+      "title": "お問い合わせ - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ZeXVvbGxtNTNVNUJ5UnNGVFc4cTl6eWdOYlVFTmQ4eV9FdXJzS0JBTjc4S0FwTmNzVkJDbWE4VHByLUFFdnZVQUFB?oc=5",
+      "pubDate": "Mon, 10 Oct 2016 12:34:56 GMT",
+      "timestamp": 1476102896.0,
+      "description": "お問い合わせ&nbsp;&nbsp;ソニーストア",
+      "feedId": "store",
+      "feedName": "ストア・イベント"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKNjRobGxCV3U1cjU1ZXpZMDdweWFGYlF1enE1TloxS3VJa0g4NjZBMWRtMUVTMllmWjJza1BRTFVPeUlhektUY2t0b0N4NXdTd3Vn?oc=5",
+      "title": "定期クーポンについて - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKNjRobGxCV3U1cjU1ZXpZMDdweWFGYlF1enE1TloxS3VJa0g4NjZBMWRtMUVTMllmWjJza1BRTFVPeUlhektUY2t0b0N4NXdTd3Vn?oc=5",
+      "pubDate": "Sun, 10 Apr 2016 00:28:20 GMT",
+      "timestamp": 1460248100.0,
+      "description": "定期クーポンについて&nbsp;&nbsp;ソニーストア",
       "feedId": "store",
       "feedName": "ストア・イベント"
     },
@@ -462,22 +482,12 @@
       "feedName": "ストア・イベント"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GYjh5Q3VZOGF6UzZjY211YW5pOU84c1hac3hRMThnRDkyQ1V0dmdIemNlSDVMaVRLcXhETEowVkZFOFBNNDRJZm16NlR6eVBtNmNBQUxIRXVzaEswRnZta2o4VEVkTkt6U2tNa0hTSQ?oc=5",
-      "title": "残価設定クレジット - ソニーストア",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GYjh5Q3VZOGF6UzZjY211YW5pOU84c1hac3hRMThnRDkyQ1V0dmdIemNlSDVMaVRLcXhETEowVkZFOFBNNDRJZm16NlR6eVBtNmNBQUxIRXVzaEswRnZta2o4VEVkTkt6U2tNa0hTSQ?oc=5",
-      "pubDate": "Tue, 24 Mar 2015 20:42:01 GMT",
-      "timestamp": 1427229721.0,
-      "description": "残価設定クレジット&nbsp;&nbsp;ソニーストア",
-      "feedId": "store",
-      "feedName": "ストア・イベント"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtOElaZ01ZUEo3cjhrQk1haldMSkIyaE5GakNkSkFRS2t2ZmoxVmlEckVkbWZDUGlTd0pBSlFWWl9fdmZRQk14MWg4NU5nT1g3Y216bVNwX0xLRTdMRjBmYlRFQy0?oc=5",
-      "title": "送料、配送 | ご注文の前に | ソニーストアのご利用ガイド | ソニーストアについて - ソニーストア",
+      "title": "送料、配送 | ご注文の前に | ソニーストアのご利用ガイド | ソニーストアについて | ソニー - ソニーストア",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtOElaZ01ZUEo3cjhrQk1haldMSkIyaE5GakNkSkFRS2t2ZmoxVmlEckVkbWZDUGlTd0pBSlFWWl9fdmZRQk14MWg4NU5nT1g3Y216bVNwX0xLRTdMRjBmYlRFQy0?oc=5",
       "pubDate": "Tue, 24 Mar 2015 20:15:45 GMT",
       "timestamp": 1427228145.0,
-      "description": "送料、配送 | ご注文の前に | ソニーストアのご利用ガイド | ソニーストアについて&nbsp;&nbsp;ソニーストア",
+      "description": "送料、配送 | ご注文の前に | ソニーストアのご利用ガイド | ソニーストアについて | ソニー&nbsp;&nbsp;ソニーストア",
       "feedId": "store",
       "feedName": "ストア・イベント"
     },
@@ -510,16 +520,6 @@
       "description": "My Sony について&nbsp;&nbsp;ソニーストア",
       "feedId": "product",
       "feedName": "製品ニュース"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YVWk1Ul82R1gtaDVLeUtVTFZ3Y3VFdnBidUk4SnZjMWs2V1lFRHB1TThjaFVTMzhNLUk4b09wSW1TUjVPb3FDSklZWGF1QUJxR0VjeURQTQ?oc=5",
-      "title": "ソニーポイントサービス不正ログインに関するお知らせとパスワード変更のお願い | ソニー - ソニーストア",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YVWk1Ul82R1gtaDVLeUtVTFZ3Y3VFdnBidUk4SnZjMWs2V1lFRHB1TThjaFVTMzhNLUk4b09wSW1TUjVPb3FDSklZWGF1QUJxR0VjeURQTQ?oc=5",
-      "pubDate": "Fri, 02 May 2014 10:18:27 GMT",
-      "timestamp": 1399025907.0,
-      "description": "ソニーポイントサービス不正ログインに関するお知らせとパスワード変更のお願い | ソニー&nbsp;&nbsp;ソニーストア",
-      "feedId": "store",
-      "feedName": "ストア・イベント"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtR0VDY1g1ODZKMktRd0xSWXZjRUc3UWdqWUREcmpxSEstRldJRmxTQXc1dWl0Zms4ODI3U3c3OFJUS0RvamJrRmdkRFVhbU9BNnYyVUx5aw?oc=5",
@@ -572,12 +572,12 @@
       "feedName": "製品ニュース"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE92am9YeGhTd0tMOFZtb1l4dzczSmQxTUI2VDU5Tkdxc2xsc2N5LW1OXzZReGp5V0JaeXNNU3dPSTVoZw?oc=5",
-      "title": "ポータブルオーディオプレーヤー ウォークマン - ソニーストア",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE92am9YeGhTd0tMOFZtb1l4dzczSmQxTUI2VDU5Tkdxc2xsc2N5LW1OXzZReGp5V0JaeXNNU3dPSTVoZw?oc=5",
-      "pubDate": "Thu, 03 Nov 2011 02:01:24 GMT",
-      "timestamp": 1320285684.0,
-      "description": "ポータブルオーディオプレーヤー ウォークマン&nbsp;&nbsp;ソニーストア",
+      "id": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE51OFhFY3M4WnppYTVmaUFGYWhUSVVFazF5VkpEdEhCbFFBOGZVQURXWTdiTDhrX1Y3WkE5Zw?oc=5",
+      "title": "My Sony - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE51OFhFY3M4WnppYTVmaUFGYWhUSVVFazF5VkpEdEhCbFFBOGZVQURXWTdiTDhrX1Y3WkE5Zw?oc=5",
+      "pubDate": "Thu, 03 Nov 2011 02:37:56 GMT",
+      "timestamp": 1320287876.0,
+      "description": "My Sony&nbsp;&nbsp;ソニーストア",
       "feedId": "support",
       "feedName": "サポート・全般"
     },
