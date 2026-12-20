@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:04:29.655964+00:00",
+  "updatedAt": "2026-12-20T23:05:23.080559+00:00",
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sZ3ZhMWdaSmZZUk5tWFowaV96cHVJSFN0dEdSVE5pUFhtQXZEZGdTU3djWG1oU25uem4xNGlxTzdsdFp0UV9KZS1ERDVaeEh4ZFpUSDNYd2xnSUREUGJ6N09XNmF2TGpNX3hnZjlReFZIWGctRkh5YldOdw?oc=5",
@@ -90,16 +90,6 @@
       "description": "アップデート情報&nbsp;&nbsp;ソニーストア",
       "feedId": "store",
       "feedName": "ストア・イベント"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fRHotMXlhRjFVYUhPNUx0ODhjNldJeEwtMWVCc21Gbk05cGd5MUwweDJob1hSSjZ4Z2d1SG91MzY1VHZvNHV6ZTZzdkNaSXZiZ3pPcEd5eUxrSmMxTVVQR2tiSTNWcVdmcG1seFJR?oc=5",
-      "title": "ECM-W5 本体ソフトウェアアップデート Ver. 1.1（Windows） - ソニーストア",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fRHotMXlhRjFVYUhPNUx0ODhjNldJeEwtMWVCc21Gbk05cGd5MUwweDJob1hSSjZ4Z2d1SG91MzY1VHZvNHV6ZTZzdkNaSXZiZ3pPcEd5eUxrSmMxTVVQR2tiSTNWcVdmcG1seFJR?oc=5",
-      "pubDate": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "timestamp": 1795075200.0,
-      "description": "ECM-W5 本体ソフトウェアアップデート Ver. 1.1（Windows）&nbsp;&nbsp;ソニーストア",
-      "feedId": "support",
-      "feedName": "サポート・全般"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kWGFrWG0wNUZMNE1lRV9jM3Y0YkJ5SDU1LVEwN3k4SUYtbzY5WGliWEJDZllCNllyeFpGNi1saWFNUnNtd1pZOE9KMlk2SnBqUEkwNnRZdXVuQnc0TTVGUGR4eXc0UEozaWduNHZn?oc=5",
@@ -210,6 +200,16 @@
       "description": "Music Center for PC&nbsp;&nbsp;ソニーストア",
       "feedId": "product",
       "feedName": "製品ニュース"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSC1Hb05BYmNidUxkcl9tN05uVEh2aTgzWkJfaVVjWTk2c0JsWUVJUXJjNFVyel91SWI3ZlJ1bDMxQVY1RF8xVDE3Uy13S1A5MGxOY25FSmhsbUZBVGNDMHEyN3pRQUx2TmV3UFQ1YnlYQQ?oc=5",
+      "title": "Music Center for PC - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSC1Hb05BYmNidUxkcl9tN05uVEh2aTgzWkJfaVVjWTk2c0JsWUVJUXJjNFVyel91SWI3ZlJ1bDMxQVY1RF8xVDE3Uy13S1A5MGxOY25FSmhsbUZBVGNDMHEyN3pRQUx2TmV3UFQ1YnlYQQ?oc=5",
+      "pubDate": "Tue, 03 Mar 2026 04:56:44 GMT",
+      "timestamp": 1772513804.0,
+      "description": "Music Center for PC&nbsp;&nbsp;ソニーストア",
+      "feedId": "support",
+      "feedName": "サポート・全般"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBlZnhtMjJsRThrdGhqQkMxWWVaeGNXTVpvVHZleXg3eGw2RGhuVGw4cDU0MlViNWZnZnBYcU9sWExqSVJtVDA1cDhn?oc=5",
@@ -402,22 +402,22 @@
       "feedName": "カメラ更新"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORVgycmVPMDZxdkg3Sm9jQXd4NFY2U1lidXlBZXZ5ekR6U19NdzZkN28tRkU4eHBleDYwU1BDWUtiSUczemVua0MtV1N4ajJKWGhVcjJiNmdJa2VhQWNTc2tjRndYcGUwNXoxQlhLOUdYREp1cjgtZWlSblRKLWdqV01fSHltbmln?oc=5",
-      "title": "VAIO 電子マニュアル | VAIOを最新の状態に更新する - ソニーストア",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORVgycmVPMDZxdkg3Sm9jQXd4NFY2U1lidXlBZXZ5ekR6U19NdzZkN28tRkU4eHBleDYwU1BDWUtiSUczemVua0MtV1N4ajJKWGhVcjJiNmdJa2VhQWNTc2tjRndYcGUwNXoxQlhLOUdYREp1cjgtZWlSblRKLWdqV01fSHltbmln?oc=5",
-      "pubDate": "Fri, 30 Mar 2018 10:51:10 GMT",
-      "timestamp": 1522407070.0,
-      "description": "VAIO 電子マニュアル | VAIOを最新の状態に更新する&nbsp;&nbsp;ソニーストア",
-      "feedId": "camera_update",
-      "feedName": "カメラ更新"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wZW5heGxUYXFmdlM0bk1nU3ZJOXhzQWpQTVM0QUlsY3lwRHdDVF9JeUlCdUNxREs1aEoyY1RlSGF0YkhEQUpiLVRoNDhOVUxJdHBUV1lYZ3RoX0U?oc=5",
       "title": "本体アップデート情報 | ブルーレイディスク / DVDレコーダー | サポート・お問い合わせ - ソニーストア",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wZW5heGxUYXFmdlM0bk1nU3ZJOXhzQWpQTVM0QUlsY3lwRHdDVF9JeUlCdUNxREs1aEoyY1RlSGF0YkhEQUpiLVRoNDhOVUxJdHBUV1lYZ3RoX0U?oc=5",
       "pubDate": "Sat, 10 Mar 2018 10:15:03 GMT",
       "timestamp": 1520676903.0,
       "description": "本体アップデート情報 | ブルーレイディスク / DVDレコーダー | サポート・お問い合わせ&nbsp;&nbsp;ソニーストア",
+      "feedId": "camera_update",
+      "feedName": "カメラ更新"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nd1J3N3lkV3lzeGxfS010OUk0YzRuVk9HOEd5S1ptbGZsM1I5anA2WVFDcjV2ZnJLTFg4cEROY1RyRGJvSWVfRF9YLW94My1hZndDTkp1Y0h3Y2ZhdGMtOUFTMWxxYjJpZWV3SFgzY1ZIM1V2ZWNMWEpHMA?oc=5",
+      "title": "α700(DSLR-A700) ファームウェアアップデート - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nd1J3N3lkV3lzeGxfS010OUk0YzRuVk9HOEd5S1ptbGZsM1I5anA2WVFDcjV2ZnJLTFg4cEROY1RyRGJvSWVfRF9YLW94My1hZndDTkp1Y0h3Y2ZhdGMtOUFTMWxxYjJpZWV3SFgzY1ZIM1V2ZWNMWEpHMA?oc=5",
+      "pubDate": "Thu, 08 Mar 2018 02:29:47 GMT",
+      "timestamp": 1520476187.0,
+      "description": "α700(DSLR-A700) ファームウェアアップデート&nbsp;&nbsp;ソニーストア",
       "feedId": "camera_update",
       "feedName": "カメラ更新"
     },
