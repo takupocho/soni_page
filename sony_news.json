@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:45:21.177773+00:00",
+  "updatedAt": "2026-12-26T11:27:33.111014+00:00",
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1bENxSUtRWXNQQ09iaG9VTEFIMVNnMUlhLWpYd2ZkaVNkOUdoZFNSZEZtLW9vd2xpblJBRHhHM2Y2M0FfWmNRaFEyZGJhdS1QNUJYM0tyRmw1ZGxOZGY2cm5nNmo3dw?oc=5",
@@ -25,8 +25,8 @@
       "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sZ3ZhMWdaSmZZUk5tWFowaV96cHVJSFN0dEdSVE5pUFhtQXZEZGdTU3djWG1oU25uem4xNGlxTzdsdFp0UV9KZS1ERDVaeEh4ZFpUSDNYd2xnSUREUGJ6N09XNmF2TGpNX3hnZjlReFZIWGctRkh5YldOdw?oc=5",
       "title": "Xperia 1 VIII（XQ-GE44） 購入 | Xperia™ スマートフォン（SIMフリー） - ソニーストア",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sZ3ZhMWdaSmZZUk5tWFowaV96cHVJSFN0dEdSVE5pUFhtQXZEZGdTU3djWG1oU25uem4xNGlxTzdsdFp0UV9KZS1ERDVaeEh4ZFpUSDNYd2xnSUREUGJ6N09XNmF2TGpNX3hnZjlReFZIWGctRkh5YldOdw?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 01:44:32 GMT",
-      "timestamp": 1798076672.0,
+      "pubDate": "Thu, 24 Dec 2026 10:46:04 GMT",
+      "timestamp": 1798109164.0,
       "description": "Xperia 1 VIII（XQ-GE44） 購入 | Xperia™ スマートフォン（SIMフリー）&nbsp;&nbsp;ソニーストア",
       "feedId": "product",
       "feedName": "製品ニュース"
@@ -40,16 +40,6 @@
       "description": "サポート情報&nbsp;&nbsp;ソニーストア",
       "feedId": "store",
       "feedName": "ストア・イベント"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWSlZkQ1ZKak9EMS12QmZsX0wweEZ6QktndEQtbHhzNVpNSmg5QUhNZUduMzdRQ2gtYWJWb251MTdZekdxNjQ2dEhMT2Rsd0haRHBJZTZkbC1VRzkwbUE?oc=5",
-      "title": "鉄道絶景＋α 第26回弘南鉄道大鰐線（青森県） 鉄道写真家 中井精也 氏 | α Universe | デジタル一眼カメラα（アルファ） - ソニーストア",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWSlZkQ1ZKak9EMS12QmZsX0wweEZ6QktndEQtbHhzNVpNSmg5QUhNZUduMzdRQ2gtYWJWb251MTdZekdxNjQ2dEhMT2Rsd0haRHBJZTZkbC1VRzkwbUE?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 15:00:00 GMT",
-      "timestamp": 1797951600.0,
-      "description": "鉄道絶景＋α 第26回弘南鉄道大鰐線（青森県） 鉄道写真家 中井精也 氏 | α Universe | デジタル一眼カメラα（アルファ）&nbsp;&nbsp;ソニーストア",
-      "feedId": "product",
-      "feedName": "製品ニュース"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52RDBzLTB0QnZnS1kzdGRqUm1IVWNoa29BRHRYX2s0cmw0Ujg3QVFKVDZfSXJYbC1zakhhMG1MelZBNllLUUREZVRGbUdwakd4LVE?oc=5",
@@ -172,22 +162,22 @@
       "feedName": "サポート・全般"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPT1VrZVZWWFd5NlA3cTJxbkRHMDQ2ZlBmUVZrYWZHblMwSkgwOTByOUp5YnVxdWtqVEs0aGFfSXEtdXc5LVhxYWpFRzRNTU05S3FWa3pKZnlGWjVvdDdLX1BhSzZGR0p5Y2R3WXln?oc=5",
+      "title": "INZONE Hub ソフトウェアダウンロード（Version 1.0.21.0） - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPT1VrZVZWWFd5NlA3cTJxbkRHMDQ2ZlBmUVZrYWZHblMwSkgwOTByOUp5YnVxdWtqVEs0aGFfSXEtdXc5LVhxYWpFRzRNTU05S3FWa3pKZnlGWjVvdDdLX1BhSzZGR0p5Y2R3WXln?oc=5",
+      "pubDate": "Wed, 15 Apr 2026 10:09:55 GMT",
+      "timestamp": 1776247795.0,
+      "description": "INZONE Hub ソフトウェアダウンロード（Version 1.0.21.0）&nbsp;&nbsp;ソニーストア",
+      "feedId": "support",
+      "feedName": "サポート・全般"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONzdoQUw0VTlQc0Z4WWg1SmJjaHhPcUFtWHlsNGswWkFxWlJTVEtFR3RqU1lJczFOYl9pRno4bVZlaHZHZ0E4aDI2bkh6aWg2OUNJRTlxN0xnT2JaanBxeG9yQkstMklYbTFBT2JOaUdkaGZMRnJyRUk1X09fVW5NWlI1RTlZaXRkRlVQLTVZZFN4a0k?oc=5",
       "title": "ドライバーとソフトウェアのアップデート スマートフォン | ソニー - ソニーストア",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONzdoQUw0VTlQc0Z4WWg1SmJjaHhPcUFtWHlsNGswWkFxWlJTVEtFR3RqU1lJczFOYl9pRno4bVZlaHZHZ0E4aDI2bkh6aWg2OUNJRTlxN0xnT2JaanBxeG9yQkstMklYbTFBT2JOaUdkaGZMRnJyRUk1X09fVW5NWlI1RTlZaXRkRlVQLTVZZFN4a0k?oc=5",
       "pubDate": "Mon, 06 Apr 2026 06:00:41 GMT",
       "timestamp": 1775455241.0,
       "description": "ドライバーとソフトウェアのアップデート スマートフォン | ソニー&nbsp;&nbsp;ソニーストア",
-      "feedId": "support",
-      "feedName": "サポート・全般"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LQ3hXNXVacHB6bmZ1SUlPelowV2x5VGNReGpsc0gwR2VNVmVwS0tMdHJZbGpVWEZzNGZRVGFKaGZvVHFvSUJZMFRTS2JJMkEzLTAzb3Y1MF9JVjZqcERBdEVMYm4zeUxHU1pma1R3?oc=5",
-      "title": "ILME-FX30 本体ソフトウェアアップデート Ver. 6.01 - ソニーストア",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LQ3hXNXVacHB6bmZ1SUlPelowV2x5VGNReGpsc0gwR2VNVmVwS0tMdHJZbGpVWEZzNGZRVGFKaGZvVHFvSUJZMFRTS2JJMkEzLTAzb3Y1MF9JVjZqcERBdEVMYm4zeUxHU1pma1R3?oc=5",
-      "pubDate": "Wed, 18 Mar 2026 05:19:15 GMT",
-      "timestamp": 1773811155.0,
-      "description": "ILME-FX30 本体ソフトウェアアップデート Ver. 6.01&nbsp;&nbsp;ソニーストア",
       "feedId": "support",
       "feedName": "サポート・全般"
     },
@@ -208,16 +198,6 @@
       "pubDate": "Wed, 04 Mar 2026 08:24:17 GMT",
       "timestamp": 1772612657.0,
       "description": "ソニー製品のドライバーとソフトウェアのアップデート&nbsp;&nbsp;ソニーストア",
-      "feedId": "support",
-      "feedName": "サポート・全般"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOTMwRmxjcEpQY25QU3dCLS1xLTQ2LWFBVlpMajVwMnAtSXg2N0FWNEZ6eVhUTlh0Z3YtSzdFOTZlaVhyYTRRRjgxZWd0M0dUVGZCTWowU0RBU0x1TFo3Ym01QWcyMWV3SVFFeUk3N1lYYXZ0U3RCTHdfRGtkRzV6LXl1UWlqQS05SmdJd3pIZGRDUllrLVBzZm43UkttaEw5MWxDb1otUU1YV19BWkQ2RmdrVUM?oc=5",
-      "title": "サウンドバー／サラウンドスピーカー - ソニーストア",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOTMwRmxjcEpQY25QU3dCLS1xLTQ2LWFBVlpMajVwMnAtSXg2N0FWNEZ6eVhUTlh0Z3YtSzdFOTZlaVhyYTRRRjgxZWd0M0dUVGZCTWowU0RBU0x1TFo3Ym01QWcyMWV3SVFFeUk3N1lYYXZ0U3RCTHdfRGtkRzV6LXl1UWlqQS05SmdJd3pIZGRDUllrLVBzZm43UkttaEw5MWxDb1otUU1YV19BWkQ2RmdrVUM?oc=5",
-      "pubDate": "Wed, 04 Mar 2026 07:29:25 GMT",
-      "timestamp": 1772609365.0,
-      "description": "サウンドバー／サラウンドスピーカー&nbsp;&nbsp;ソニーストア",
       "feedId": "support",
       "feedName": "サポート・全般"
     },
@@ -258,6 +238,16 @@
       "pubDate": "Tue, 03 Mar 2026 05:10:48 GMT",
       "timestamp": 1772514648.0,
       "description": "総合サポート・お問い合わせ&nbsp;&nbsp;ソニーストア",
+      "feedId": "product",
+      "feedName": "製品ニュース"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSC1Hb05BYmNidUxkcl9tN05uVEh2aTgzWkJfaVVjWTk2c0JsWUVJUXJjNFVyel91SWI3ZlJ1bDMxQVY1RF8xVDE3Uy13S1A5MGxOY25FSmhsbUZBVGNDMHEyN3pRQUx2TmV3UFQ1YnlYQQ?oc=5",
+      "title": "Music Center for PC - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSC1Hb05BYmNidUxkcl9tN05uVEh2aTgzWkJfaVVjWTk2c0JsWUVJUXJjNFVyel91SWI3ZlJ1bDMxQVY1RF8xVDE3Uy13S1A5MGxOY25FSmhsbUZBVGNDMHEyN3pRQUx2TmV3UFQ1YnlYQQ?oc=5",
+      "pubDate": "Tue, 03 Mar 2026 04:56:44 GMT",
+      "timestamp": 1772513804.0,
+      "description": "Music Center for PC&nbsp;&nbsp;ソニーストア",
       "feedId": "product",
       "feedName": "製品ニュース"
     },
@@ -382,16 +372,6 @@
       "feedName": "カメラ更新"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81WHlfVks1T2dZU29vUTlSdzA1R2tzRElDNWQ2Y1BPUGpZdFhoSEhjM1JZWTJ0cjRYWmxPdVVWLWp1cFR2cjRIdFZDc0dGQ0kxak5Iag?oc=5",
-      "title": "社会福祉法人 明日へ向かって 様 - aibo",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81WHlfVks1T2dZU29vUTlSdzA1R2tzRElDNWQ2Y1BPUGpZdFhoSEhjM1JZWTJ0cjRYWmxPdVVWLWp1cFR2cjRIdFZDc0dGQ0kxak5Iag?oc=5",
-      "pubDate": "Fri, 26 Mar 2021 09:50:15 GMT",
-      "timestamp": 1616752215.0,
-      "description": "社会福祉法人 明日へ向かって 様&nbsp;&nbsp;aibo",
-      "feedId": "store",
-      "feedName": "ストア・イベント"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5samJKcmx0c2RCMk5KRFB6blBDQTJRNUtSZDRlVDJRWm84MDhOcjU2NWN4eFFmQThJT3RaRmJWS1h4SEVHdU9PV0QyQ29SeFE?oc=5",
       "title": "ソニーストア店舗 採用情報 | ソニーストアについて | ソニー - ソニーストア",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5samJKcmx0c2RCMk5KRFB6blBDQTJRNUtSZDRlVDJRWm84MDhOcjU2NWN4eFFmQThJT3RaRmJWS1h4SEVHdU9PV0QyQ29SeFE?oc=5",
@@ -400,6 +380,16 @@
       "description": "ソニーストア店舗 採用情報 | ソニーストアについて | ソニー&nbsp;&nbsp;ソニーストア",
       "feedId": "store",
       "feedName": "ストア・イベント"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SSk5GRThheHNyTFhFaW1BQkFyWkdOUXhvUDlHLVdzZnZNTVBhdG9uVTBrUV9kVTRfb2VjU19WYWgtWXdJT3Q0YlFpb1FtXzdWbVJMZFJrVEdvcmEwZ3VvanpwWVE?oc=5",
+      "title": "パソコンでテレビ視聴、かんたんダビング「PC TV Plus (Lite)」 | 関連ソフトウェア - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SSk5GRThheHNyTFhFaW1BQkFyWkdOUXhvUDlHLVdzZnZNTVBhdG9uVTBrUV9kVTRfb2VjU19WYWgtWXdJT3Q0YlFpb1FtXzdWbVJMZFJrVEdvcmEwZ3VvanpwWVE?oc=5",
+      "pubDate": "Mon, 01 Jul 2019 06:35:35 GMT",
+      "timestamp": 1561962935.0,
+      "description": "パソコンでテレビ視聴、かんたんダビング「PC TV Plus (Lite)」 | 関連ソフトウェア&nbsp;&nbsp;ソニーストア",
+      "feedId": "support",
+      "feedName": "サポート・全般"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPemNvbHZ6LWFYSUMyUlE5U3owQTJpR1lrYXZoUDZmRFZ5Z2dxeWVpdVRvVGFFbTBYYnpYTmc5VURIcnpoWld5a0pYenVOM1RfcGZfTlRQNlM0MEdXSEJzbFZteExhSXlrU1VHMkQ1dFpCbXNoNUxhRkNXTTFVSHZweEp3?oc=5",
@@ -488,6 +478,16 @@
       "pubDate": "Mon, 10 Oct 2016 12:34:56 GMT",
       "timestamp": 1476102896.0,
       "description": "お問い合わせ&nbsp;&nbsp;ソニーストア",
+      "feedId": "store",
+      "feedName": "ストア・イベント"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKNjRobGxCV3U1cjU1ZXpZMDdweWFGYlF1enE1TloxS3VJa0g4NjZBMWRtMUVTMllmWjJza1BRTFVPeUlhektUY2t0b0N4NXdTd3Vn?oc=5",
+      "title": "定期クーポンについて - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKNjRobGxCV3U1cjU1ZXpZMDdweWFGYlF1enE1TloxS3VJa0g4NjZBMWRtMUVTMllmWjJza1BRTFVPeUlhektUY2t0b0N4NXdTd3Vn?oc=5",
+      "pubDate": "Sun, 10 Apr 2016 00:28:20 GMT",
+      "timestamp": 1460248100.0,
+      "description": "定期クーポンについて&nbsp;&nbsp;ソニーストア",
       "feedId": "store",
       "feedName": "ストア・イベント"
     },
