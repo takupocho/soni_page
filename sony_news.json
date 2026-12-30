@@ -1,16 +1,6 @@
 {
-  "updatedAt": "2026-12-29T18:31:42.235650+00:00",
+  "updatedAt": "2026-12-30T00:07:33.739149+00:00",
   "items": [
-    {
-      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sZ3ZhMWdaSmZZUk5tWFowaV96cHVJSFN0dEdSVE5pUFhtQXZEZGdTU3djWG1oU25uem4xNGlxTzdsdFp0UV9KZS1ERDVaeEh4ZFpUSDNYd2xnSUREUGJ6N09XNmF2TGpNX3hnZjlReFZIWGctRkh5YldOdw?oc=5",
-      "title": "Xperia 1 VIII（XQ-GE44） 購入 | Xperia™ スマートフォン（SIMフリー） - ソニーストア",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sZ3ZhMWdaSmZZUk5tWFowaV96cHVJSFN0dEdSVE5pUFhtQXZEZGdTU3djWG1oU25uem4xNGlxTzdsdFp0UV9KZS1ERDVaeEh4ZFpUSDNYd2xnSUREUGJ6N09XNmF2TGpNX3hnZjlReFZIWGctRkh5YldOdw?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 17:15:38 GMT",
-      "timestamp": 1798478138.0,
-      "description": "Xperia 1 VIII（XQ-GE44） 購入 | Xperia™ スマートフォン（SIMフリー）&nbsp;&nbsp;ソニーストア",
-      "feedId": "product",
-      "feedName": "製品ニュース"
-    },
     {
       "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RX0N3cUtkRzVOYmp3TkZOX2tMTkNGTEF0LTVvNkxPY0YwMEpCclUtQXFuTHlkS1RpMWt6bFN0ZnZ5MXdjUlhGT08wbHl3WEY4SkVJODV0SFMzbHBGVWo4RXJjOA?oc=5",
       "title": "サポート情報 - ソニーストア",
@@ -72,6 +62,26 @@
       "feedName": "カメラ更新"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fRHotMXlhRjFVYUhPNUx0ODhjNldJeEwtMWVCc21Gbk05cGd5MUwweDJob1hSSjZ4Z2d1SG91MzY1VHZvNHV6ZTZzdkNaSXZiZ3pPcEd5eUxrSmMxTVVQR2tiSTNWcVdmcG1seFJR?oc=5",
+      "title": "ECM-W5 本体ソフトウェアアップデート Ver. 1.1（Windows） - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fRHotMXlhRjFVYUhPNUx0ODhjNldJeEwtMWVCc21Gbk05cGd5MUwweDJob1hSSjZ4Z2d1SG91MzY1VHZvNHV6ZTZzdkNaSXZiZ3pPcEd5eUxrSmMxTVVQR2tiSTNWcVdmcG1seFJR?oc=5",
+      "pubDate": "Fri, 20 Nov 2026 17:45:57 GMT",
+      "timestamp": 1795196757.0,
+      "description": "ECM-W5 本体ソフトウェアアップデート Ver. 1.1（Windows）&nbsp;&nbsp;ソニーストア",
+      "feedId": "support",
+      "feedName": "サポート・全般"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kWGFrWG0wNUZMNE1lRV9jM3Y0YkJ5SDU1LVEwN3k4SUYtbzY5WGliWEJDZllCNllyeFpGNi1saWFNUnNtd1pZOE9KMlk2SnBqUEkwNnRZdXVuQnc0TTVGUGR4eXc0UEozaWduNHZn?oc=5",
+      "title": "BRAVIA Theatre System 6（HT-S60）本体ソフトウェアアップデート Ver. 1.118 - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kWGFrWG0wNUZMNE1lRV9jM3Y0YkJ5SDU1LVEwN3k4SUYtbzY5WGliWEJDZllCNllyeFpGNi1saWFNUnNtd1pZOE9KMlk2SnBqUEkwNnRZdXVuQnc0TTVGUGR4eXc0UEozaWduNHZn?oc=5",
+      "pubDate": "Wed, 11 Nov 2026 03:15:33 GMT",
+      "timestamp": 1794366933.0,
+      "description": "BRAVIA Theatre System 6（HT-S60）本体ソフトウェアアップデート Ver. 1.118&nbsp;&nbsp;ソニーストア",
+      "feedId": "support",
+      "feedName": "サポート・全般"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wcE91OWlQRHA0QnRUS05HMUV3OGJ4ck5vcUhOemQ5Zk1mZkc5aFB2OTEzc1hBbGJpTXByY2RxcWFvb0Z2a1FKNllJUEFYTjJXSXBRQlNibmhoUQ?oc=5",
       "title": "MDR-3R | ヘッドホン - ソニーストア",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wcE91OWlQRHA0QnRUS05HMUV3OGJ4ck5vcUhOemQ5Zk1mZkc5aFB2OTEzc1hBbGJpTXByY2RxcWFvb0Z2a1FKNllJUEFYTjJXSXBRQlNibmhoUQ?oc=5",
@@ -100,6 +110,126 @@
       "description": "Xperia 10 VIII（XQ-GH44） 購入 | Xperia™ スマートフォン（SIMフリー）&nbsp;&nbsp;ソニーストア",
       "feedId": "product",
       "feedName": "製品ニュース"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zX0FqbW1oVEMwSTFQUjNOYXFtTGRDYmJ2S0M1d3VTTlh1RTRtTGtwVlk1M0dnalJKbzM5RTdoUUx3Z2p1SE1WTEZURzRjckdDVngtT3FHOXhFQmc?oc=5",
+      "title": "Xperia 10 VIII - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zX0FqbW1oVEMwSTFQUjNOYXFtTGRDYmJ2S0M1d3VTTlh1RTRtTGtwVlk1M0dnalJKbzM5RTdoUUx3Z2p1SE1WTEZURzRjckdDVngtT3FHOXhFQmc?oc=5",
+      "pubDate": "Tue, 25 Aug 2026 02:29:01 GMT",
+      "timestamp": 1787624941.0,
+      "description": "Xperia 10 VIII&nbsp;&nbsp;ソニーストア",
+      "feedId": "support",
+      "feedName": "サポート・全般"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sZ3ZhMWdaSmZZUk5tWFowaV96cHVJSFN0dEdSVE5pUFhtQXZEZGdTU3djWG1oU25uem4xNGlxTzdsdFp0UV9KZS1ERDVaeEh4ZFpUSDNYd2xnSUREUGJ6N09XNmF2TGpNX3hnZjlReFZIWGctRkh5YldOdw?oc=5",
+      "title": "Xperia 1 VIII（XQ-GE44） 購入 | Xperia™ スマートフォン（SIMフリー） - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sZ3ZhMWdaSmZZUk5tWFowaV96cHVJSFN0dEdSVE5pUFhtQXZEZGdTU3djWG1oU25uem4xNGlxTzdsdFp0UV9KZS1ERDVaeEh4ZFpUSDNYd2xnSUREUGJ6N09XNmF2TGpNX3hnZjlReFZIWGctRkh5YldOdw?oc=5",
+      "pubDate": "Wed, 13 May 2026 02:14:31 GMT",
+      "timestamp": 1778638471.0,
+      "description": "Xperia 1 VIII（XQ-GE44） 購入 | Xperia™ スマートフォン（SIMフリー）&nbsp;&nbsp;ソニーストア",
+      "feedId": "product",
+      "feedName": "製品ニュース"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43YjZhcl9MNWdQN0NnbXBZbUJrZjNxbTlkbU13ZTRjX1JUWVJveXJ1UVZ5UmhVNkdjYnZXUl9SOVEzWXBwNUc1T25yZE53LTFtUEZQanVjQ210Zw?oc=5",
+      "title": "Xperia 1 VIII - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43YjZhcl9MNWdQN0NnbXBZbUJrZjNxbTlkbU13ZTRjX1JUWVJveXJ1UVZ5UmhVNkdjYnZXUl9SOVEzWXBwNUc1T25yZE53LTFtUEZQanVjQ210Zw?oc=5",
+      "pubDate": "Wed, 13 May 2026 02:07:25 GMT",
+      "timestamp": 1778638045.0,
+      "description": "Xperia 1 VIII&nbsp;&nbsp;ソニーストア",
+      "feedId": "support",
+      "feedName": "サポート・全般"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fTEhZOVpKMkJyQTVBR1VJWVh5SWdlV2UtbFRmOEpxcWFZUGdaZl9LOUpXU2NRak4yaHJTMU4wRHUxbXhzNkd5SDFScVhGWWlVUk9EOGhUSEhULXQtMHRNRDJSUFA3NmROMngydXZn?oc=5",
+      "title": "ILCE-7RM4A 本体ソフトウェアアップデート Ver. 1.13 （Windows） - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fTEhZOVpKMkJyQTVBR1VJWVh5SWdlV2UtbFRmOEpxcWFZUGdaZl9LOUpXU2NRak4yaHJTMU4wRHUxbXhzNkd5SDFScVhGWWlVUk9EOGhUSEhULXQtMHRNRDJSUFA3NmROMngydXZn?oc=5",
+      "pubDate": "Thu, 16 Apr 2026 08:34:46 GMT",
+      "timestamp": 1776328486.0,
+      "description": "ILCE-7RM4A 本体ソフトウェアアップデート Ver. 1.13 （Windows）&nbsp;&nbsp;ソニーストア",
+      "feedId": "support",
+      "feedName": "サポート・全般"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONzdoQUw0VTlQc0Z4WWg1SmJjaHhPcUFtWHlsNGswWkFxWlJTVEtFR3RqU1lJczFOYl9pRno4bVZlaHZHZ0E4aDI2bkh6aWg2OUNJRTlxN0xnT2JaanBxeG9yQkstMklYbTFBT2JOaUdkaGZMRnJyRUk1X09fVW5NWlI1RTlZaXRkRlVQLTVZZFN4a0k?oc=5",
+      "title": "ドライバーとソフトウェアのアップデート スマートフォン | ソニー - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONzdoQUw0VTlQc0Z4WWg1SmJjaHhPcUFtWHlsNGswWkFxWlJTVEtFR3RqU1lJczFOYl9pRno4bVZlaHZHZ0E4aDI2bkh6aWg2OUNJRTlxN0xnT2JaanBxeG9yQkstMklYbTFBT2JOaUdkaGZMRnJyRUk1X09fVW5NWlI1RTlZaXRkRlVQLTVZZFN4a0k?oc=5",
+      "pubDate": "Mon, 06 Apr 2026 06:00:41 GMT",
+      "timestamp": 1775455241.0,
+      "description": "ドライバーとソフトウェアのアップデート スマートフォン | ソニー&nbsp;&nbsp;ソニーストア",
+      "feedId": "support",
+      "feedName": "サポート・全般"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LQ3hXNXVacHB6bmZ1SUlPelowV2x5VGNReGpsc0gwR2VNVmVwS0tMdHJZbGpVWEZzNGZRVGFKaGZvVHFvSUJZMFRTS2JJMkEzLTAzb3Y1MF9JVjZqcERBdEVMYm4zeUxHU1pma1R3?oc=5",
+      "title": "ILME-FX30 本体ソフトウェアアップデート Ver. 6.01 - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LQ3hXNXVacHB6bmZ1SUlPelowV2x5VGNReGpsc0gwR2VNVmVwS0tMdHJZbGpVWEZzNGZRVGFKaGZvVHFvSUJZMFRTS2JJMkEzLTAzb3Y1MF9JVjZqcERBdEVMYm4zeUxHU1pma1R3?oc=5",
+      "pubDate": "Wed, 18 Mar 2026 05:19:15 GMT",
+      "timestamp": 1773811155.0,
+      "description": "ILME-FX30 本体ソフトウェアアップデート Ver. 6.01&nbsp;&nbsp;ソニーストア",
+      "feedId": "support",
+      "feedName": "サポート・全般"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tTHhFb21VanNTS3k1MVhZODhlMkcyR1NMUXRKMW5pU3dIYVo4eGowZHFwdXhpb1ZUZmh6NV8ybEdFR3JYMUZoTVZwVmh0X0szdzN1Q1JUT0V1SDJ0Z181d2ZKSDl3V3lDZkhaRzVB?oc=5",
+      "title": "SEL600F40GM レンズ 本体ソフトウェアアップデート Ver. 02 - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tTHhFb21VanNTS3k1MVhZODhlMkcyR1NMUXRKMW5pU3dIYVo4eGowZHFwdXhpb1ZUZmh6NV8ybEdFR3JYMUZoTVZwVmh0X0szdzN1Q1JUT0V1SDJ0Z181d2ZKSDl3V3lDZkhaRzVB?oc=5",
+      "pubDate": "Tue, 10 Mar 2026 09:07:28 GMT",
+      "timestamp": 1773133648.0,
+      "description": "SEL600F40GM レンズ 本体ソフトウェアアップデート Ver. 02&nbsp;&nbsp;ソニーストア",
+      "feedId": "support",
+      "feedName": "サポート・全般"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jSmhOb0xJZkw1SGt3dUc2Y1l4ZFhOaFJJNDNlbmdxLUc0Z0VjTUR4SDBwcGR1bkM4ZEhRLXRvbGZsTEhLbzQyV3hFVkR5SHpRRTF3NlpEQXNSWkZhbmp6LWozNA?oc=5",
+      "title": "ソニー製品のドライバーとソフトウェアのアップデート - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jSmhOb0xJZkw1SGt3dUc2Y1l4ZFhOaFJJNDNlbmdxLUc0Z0VjTUR4SDBwcGR1bkM4ZEhRLXRvbGZsTEhLbzQyV3hFVkR5SHpRRTF3NlpEQXNSWkZhbmp6LWozNA?oc=5",
+      "pubDate": "Wed, 04 Mar 2026 08:24:17 GMT",
+      "timestamp": 1772612657.0,
+      "description": "ソニー製品のドライバーとソフトウェアのアップデート&nbsp;&nbsp;ソニーストア",
+      "feedId": "support",
+      "feedName": "サポート・全般"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOTMwRmxjcEpQY25QU3dCLS1xLTQ2LWFBVlpMajVwMnAtSXg2N0FWNEZ6eVhUTlh0Z3YtSzdFOTZlaVhyYTRRRjgxZWd0M0dUVGZCTWowU0RBU0x1TFo3Ym01QWcyMWV3SVFFeUk3N1lYYXZ0U3RCTHdfRGtkRzV6LXl1UWlqQS05SmdJd3pIZGRDUllrLVBzZm43UkttaEw5MWxDb1otUU1YV19BWkQ2RmdrVUM?oc=5",
+      "title": "サウンドバー／サラウンドスピーカー - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOTMwRmxjcEpQY25QU3dCLS1xLTQ2LWFBVlpMajVwMnAtSXg2N0FWNEZ6eVhUTlh0Z3YtSzdFOTZlaVhyYTRRRjgxZWd0M0dUVGZCTWowU0RBU0x1TFo3Ym01QWcyMWV3SVFFeUk3N1lYYXZ0U3RCTHdfRGtkRzV6LXl1UWlqQS05SmdJd3pIZGRDUllrLVBzZm43UkttaEw5MWxDb1otUU1YV19BWkQ2RmdrVUM?oc=5",
+      "pubDate": "Wed, 04 Mar 2026 07:29:25 GMT",
+      "timestamp": 1772609365.0,
+      "description": "サウンドバー／サラウンドスピーカー&nbsp;&nbsp;ソニーストア",
+      "feedId": "support",
+      "feedName": "サポート・全般"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZDEtY01LdDE5Wjc4NVBpVldOWnVZcFdPUjlLQ2NSai1lTVVqTjhhN1FaZG1XREVud3RBem54MS1kcDViNm9XelR1MTVuZ0R6d0hBbnJIZ200bU9fWG5jZ1Axa25KMXYyVFBTODJiSElWNGhvTkw0UDNCWHNwbFF3S183WDY?oc=5",
+      "title": "ILCE-7C - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZDEtY01LdDE5Wjc4NVBpVldOWnVZcFdPUjlLQ2NSai1lTVVqTjhhN1FaZG1XREVud3RBem54MS1kcDViNm9XelR1MTVuZ0R6d0hBbnJIZ200bU9fWG5jZ1Axa25KMXYyVFBTODJiSElWNGhvTkw0UDNCWHNwbFF3S183WDY?oc=5",
+      "pubDate": "Wed, 04 Mar 2026 01:43:38 GMT",
+      "timestamp": 1772588618.0,
+      "description": "ILCE-7C&nbsp;&nbsp;ソニーストア",
+      "feedId": "support",
+      "feedName": "サポート・全般"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YRFFQOEc4YVJYVzh5SENjUWRva0NjNzBhRUpReDZKVnRwNE1Pam04WHlQTzhKZHFFSHk3d0ppZXg0LXNnRWpVRTN1QWRlSldEWjFnbVR3d2JYZi1mcUkyOXFBWEFBSE9RTFBnWndn?oc=5",
+      "title": "メモリーカードでカメラをアップデートする方法 - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YRFFQOEc4YVJYVzh5SENjUWRva0NjNzBhRUpReDZKVnRwNE1Pam04WHlQTzhKZHFFSHk3d0ppZXg0LXNnRWpVRTN1QWRlSldEWjFnbVR3d2JYZi1mcUkyOXFBWEFBSE9RTFBnWndn?oc=5",
+      "pubDate": "Tue, 03 Mar 2026 11:39:01 GMT",
+      "timestamp": 1772537941.0,
+      "description": "メモリーカードでカメラをアップデートする方法&nbsp;&nbsp;ソニーストア",
+      "feedId": "support",
+      "feedName": "サポート・全般"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ndjZPbmZGRnFlWlVkYzFacGgzT1hLSTcyRnVWUnd6S2NuWVBnN0cycldIMVhlekRmN3ZFYkk0V3ZaWVZIcUhPTmtETmlMVWFTVWpJckVOZnc5a2RKbWV3VXl2OG9WT2N3V1ViTHdB?oc=5",
+      "title": "Creators' App カメラをアップデートする - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ndjZPbmZGRnFlWlVkYzFacGgzT1hLSTcyRnVWUnd6S2NuWVBnN0cycldIMVhlekRmN3ZFYkk0V3ZaWVZIcUhPTmtETmlMVWFTVWpJckVOZnc5a2RKbWV3VXl2OG9WT2N3V1ViTHdB?oc=5",
+      "pubDate": "Tue, 03 Mar 2026 05:17:21 GMT",
+      "timestamp": 1772515041.0,
+      "description": "Creators' App カメラをアップデートする&nbsp;&nbsp;ソニーストア",
+      "feedId": "support",
+      "feedName": "サポート・全般"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSC1Hb05BYmNidUxkcl9tN05uVEh2aTgzWkJfaVVjWTk2c0JsWUVJUXJjNFVyel91SWI3ZlJ1bDMxQVY1RF8xVDE3Uy13S1A5MGxOY25FSmhsbUZBVGNDMHEyN3pRQUx2TmV3UFQ1YnlYQQ?oc=5",
@@ -140,6 +270,16 @@
       "description": "CFI-2200B01 購入 | PlayStation（R）5&nbsp;&nbsp;ソニーストア",
       "feedId": "product",
       "feedName": "製品ニュース"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxekJVVk01SHRMMm1jdVBtYW1nZVl4RFByWmtBY3BQeVpjUnVjQ0dRY25yaHQyZEhYQmxZU0lDU1ZEekZLd0hETE5nVXlZSEhoYV9qWjg0Mm1kaUl2MklLczgwNlBoZWZJaTA2dGlWMWRKWjFaY2c?oc=5",
+      "title": "ソフトウェアアップデートできているか確認したい / 自動アップデートされるための設定方法は？ - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxekJVVk01SHRMMm1jdVBtYW1nZVl4RFByWmtBY3BQeVpjUnVjQ0dRY25yaHQyZEhYQmxZU0lDU1ZEekZLd0hETE5nVXlZSEhoYV9qWjg0Mm1kaUl2MklLczgwNlBoZWZJaTA2dGlWMWRKWjFaY2c?oc=5",
+      "pubDate": "Thu, 19 Jun 2025 07:00:00 GMT",
+      "timestamp": 1750316400.0,
+      "description": "ソフトウェアアップデートできているか確認したい / 自動アップデートされるための設定方法は？&nbsp;&nbsp;ソニーストア",
+      "feedId": "support",
+      "feedName": "サポート・全般"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUFdqTXc3M2RzMmYwRC15TklZU1dWNTcySTZGME9TME9tbmhDa0dsYVpfb19idDY4aFZ4WUpMcDY5QWpiaWpIeFhqYkdUbmNjTlVkMWlFWFBEd0dXajF0OXh2NE9BLVNVVnB0TXI3VF9hUnRqMlpzNVh1MTlxbjljRmFTRy1IWmpG?oc=5",
@@ -250,6 +390,16 @@
       "description": "ソニーストア店舗 採用情報 | ソニーストアについて | ソニー&nbsp;&nbsp;ソニーストア",
       "feedId": "store",
       "feedName": "ストア・イベント"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SSk5GRThheHNyTFhFaW1BQkFyWkdOUXhvUDlHLVdzZnZNTVBhdG9uVTBrUV9kVTRfb2VjU19WYWgtWXdJT3Q0YlFpb1FtXzdWbVJMZFJrVEdvcmEwZ3VvanpwWVE?oc=5",
+      "title": "パソコンでテレビ視聴、かんたんダビング「PC TV Plus (Lite)」 | 関連ソフトウェア - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SSk5GRThheHNyTFhFaW1BQkFyWkdOUXhvUDlHLVdzZnZNTVBhdG9uVTBrUV9kVTRfb2VjU19WYWgtWXdJT3Q0YlFpb1FtXzdWbVJMZFJrVEdvcmEwZ3VvanpwWVE?oc=5",
+      "pubDate": "Mon, 01 Jul 2019 06:35:35 GMT",
+      "timestamp": 1561962935.0,
+      "description": "パソコンでテレビ視聴、かんたんダビング「PC TV Plus (Lite)」 | 関連ソフトウェア&nbsp;&nbsp;ソニーストア",
+      "feedId": "support",
+      "feedName": "サポート・全般"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPemNvbHZ6LWFYSUMyUlE5U3owQTJpR1lrYXZoUDZmRFZ5Z2dxeWVpdVRvVGFFbTBYYnpYTmc5VURIcnpoWld5a0pYenVOM1RfcGZfTlRQNlM0MEdXSEJzbFZteExhSXlrU1VHMkQ1dFpCbXNoNUxhRkNXTTFVSHZweEp3?oc=5",
