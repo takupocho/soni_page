@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-30T00:07:33.739149+00:00",
+  "updatedAt": "2026-12-30T07:38:38.857632+00:00",
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sZ3ZhMWdaSmZZUk5tWFowaV96cHVJSFN0dEdSVE5pUFhtQXZEZGdTU3djWG1oU25uem4xNGlxTzdsdFp0UV9KZS1ERDVaeEh4ZFpUSDNYd2xnSUREUGJ6N09XNmF2TGpNX3hnZjlReFZIWGctRkh5YldOdw?oc=5",
+      "title": "Xperia 1 VIII（XQ-GE44） 購入 | Xperia™ スマートフォン（SIMフリー） - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sZ3ZhMWdaSmZZUk5tWFowaV96cHVJSFN0dEdSVE5pUFhtQXZEZGdTU3djWG1oU25uem4xNGlxTzdsdFp0UV9KZS1ERDVaeEh4ZFpUSDNYd2xnSUREUGJ6N09XNmF2TGpNX3hnZjlReFZIWGctRkh5YldOdw?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 05:24:48 GMT",
+      "timestamp": 1798435488.0,
+      "description": "Xperia 1 VIII（XQ-GE44） 購入 | Xperia™ スマートフォン（SIMフリー）&nbsp;&nbsp;ソニーストア",
+      "feedId": "product",
+      "feedName": "製品ニュース"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RX0N3cUtkRzVOYmp3TkZOX2tMTkNGTEF0LTVvNkxPY0YwMEpCclUtQXFuTHlkS1RpMWt6bFN0ZnZ5MXdjUlhGT08wbHl3WEY4SkVJODV0SFMzbHBGVWo4RXJjOA?oc=5",
       "title": "サポート情報 - ソニーストア",
@@ -40,26 +50,6 @@
       "description": "星空フォト＆ムービーコンテスト2026 結果発表&nbsp;&nbsp;ソニーストア",
       "feedId": "store",
       "feedName": "ストア・イベント"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUl9CXzlnNGVfMjlmby0wSHZGS0pFTWJWTEJMYW95dUszTjYwZFZzVlZVZU1ZdzUzeTZwNFZmZzF1R3NudjJRQUxveGxRS1lUYU9QSFI4Y3JPX0V0NUExeUJJU3FQVjEycXZmQ1JpMi1xV1VpNTlHX0tUS1RlX3VjcDZ6VQ?oc=5",
-      "title": "Video & TV SideView サポート Version 8.4.0 iOS 版アップデートのお知らせ - ソニーストア",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUl9CXzlnNGVfMjlmby0wSHZGS0pFTWJWTEJMYW95dUszTjYwZFZzVlZVZU1ZdzUzeTZwNFZmZzF1R3NudjJRQUxveGxRS1lUYU9QSFI4Y3JPX0V0NUExeUJJU3FQVjEycXZmQ1JpMi1xV1VpNTlHX0tUS1RlX3VjcDZ6VQ?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "timestamp": 1796025600.0,
-      "description": "Video & TV SideView サポート Version 8.4.0 iOS 版アップデートのお知らせ&nbsp;&nbsp;ソニーストア",
-      "feedId": "camera_update",
-      "feedName": "カメラ更新"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTThDWV9aSzMtOE1pdXp6bFNXVmJzVlpXQ3hNdWpUS0dfaFlOT1c5TThhZGJQQmRRRmlXX1hrOEFwdmZDNkV5cnZ2d0xBNEJlMEpnUTh2NXQ4dWhEYkhpU09WZFo2dnZsR3B1VUIwaW1RTklNLXc3TDF5RzlYT1NfLWtQQk84WmtB?oc=5",
-      "title": "Video & TV SideView サポート Version 8.4.0 Android 版アップデートのお知らせ - ソニーストア",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTThDWV9aSzMtOE1pdXp6bFNXVmJzVlpXQ3hNdWpUS0dfaFlOT1c5TThhZGJQQmRRRmlXX1hrOEFwdmZDNkV5cnZ2d0xBNEJlMEpnUTh2NXQ4dWhEYkhpU09WZFo2dnZsR3B1VUIwaW1RTklNLXc3TDF5RzlYT1NfLWtQQk84WmtB?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "timestamp": 1796025600.0,
-      "description": "Video & TV SideView サポート Version 8.4.0 Android 版アップデートのお知らせ&nbsp;&nbsp;ソニーストア",
-      "feedId": "camera_update",
-      "feedName": "カメラ更新"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fRHotMXlhRjFVYUhPNUx0ODhjNldJeEwtMWVCc21Gbk05cGd5MUwweDJob1hSSjZ4Z2d1SG91MzY1VHZvNHV6ZTZzdkNaSXZiZ3pPcEd5eUxrSmMxTVVQR2tiSTNWcVdmcG1seFJR?oc=5",
@@ -102,14 +92,24 @@
       "feedName": "製品ニュース"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53blEzYzNBN0dFV3FMSkp0a2l4YVNnMi03YnRqdzJUcUI5V1lKTjNGRDZRa2tEYW1YTThFaXlXbE1xcUZobFZTUnAtdy02V0w2VXZlSkVvVE5GbWFpa09mQ2tteS1TWmdyYnJWLVVGYXdaVS05YXlyVWJReDhfQQ?oc=5",
-      "title": "Xperia 10 VIII（XQ-GH44） 購入 | Xperia™ スマートフォン（SIMフリー） - ソニーストア",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53blEzYzNBN0dFV3FMSkp0a2l4YVNnMi03YnRqdzJUcUI5V1lKTjNGRDZRa2tEYW1YTThFaXlXbE1xcUZobFZTUnAtdy02V0w2VXZlSkVvVE5GbWFpa09mQ2tteS1TWmdyYnJWLVVGYXdaVS05YXlyVWJReDhfQQ?oc=5",
-      "pubDate": "Thu, 01 Oct 2026 00:22:55 GMT",
-      "timestamp": 1790814175.0,
-      "description": "Xperia 10 VIII（XQ-GH44） 購入 | Xperia™ スマートフォン（SIMフリー）&nbsp;&nbsp;ソニーストア",
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RTHdRUnpsV3NNd0VKWjhoZjB4LXhOM1ZRUkRobDhkeHhwUF9TOU16bjJBUm9qY1F5LThSU2llRFNCSGZnRHBMTmVoUm1uUWtid2VDaWRiVjVfcUdYbEozaktMZGhtX0NHWi0zUkNn?oc=5",
+      "title": "指紋認証がうまく反応しない／認識が悪くなった - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RTHdRUnpsV3NNd0VKWjhoZjB4LXhOM1ZRUkRobDhkeHhwUF9TOU16bjJBUm9qY1F5LThSU2llRFNCSGZnRHBMTmVoUm1uUWtid2VDaWRiVjVfcUdYbEozaktMZGhtX0NHWi0zUkNn?oc=5",
+      "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
+      "timestamp": 1791356400.0,
+      "description": "指紋認証がうまく反応しない／認識が悪くなった&nbsp;&nbsp;ソニーストア",
       "feedId": "product",
       "feedName": "製品ニュース"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RTHdRUnpsV3NNd0VKWjhoZjB4LXhOM1ZRUkRobDhkeHhwUF9TOU16bjJBUm9qY1F5LThSU2llRFNCSGZnRHBMTmVoUm1uUWtid2VDaWRiVjVfcUdYbEozaktMZGhtX0NHWi0zUkNn?oc=5",
+      "title": "指紋認証がうまく反応しない／認識が悪くなった - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RTHdRUnpsV3NNd0VKWjhoZjB4LXhOM1ZRUkRobDhkeHhwUF9TOU16bjJBUm9qY1F5LThSU2llRFNCSGZnRHBMTmVoUm1uUWtid2VDaWRiVjVfcUdYbEozaktMZGhtX0NHWi0zUkNn?oc=5",
+      "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
+      "timestamp": 1791356400.0,
+      "description": "指紋認証がうまく反応しない／認識が悪くなった&nbsp;&nbsp;ソニーストア",
+      "feedId": "support",
+      "feedName": "サポート・全般"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zX0FqbW1oVEMwSTFQUjNOYXFtTGRDYmJ2S0M1d3VTTlh1RTRtTGtwVlk1M0dnalJKbzM5RTdoUUx3Z2p1SE1WTEZURzRjckdDVngtT3FHOXhFQmc?oc=5",
@@ -120,16 +120,6 @@
       "description": "Xperia 10 VIII&nbsp;&nbsp;ソニーストア",
       "feedId": "support",
       "feedName": "サポート・全般"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sZ3ZhMWdaSmZZUk5tWFowaV96cHVJSFN0dEdSVE5pUFhtQXZEZGdTU3djWG1oU25uem4xNGlxTzdsdFp0UV9KZS1ERDVaeEh4ZFpUSDNYd2xnSUREUGJ6N09XNmF2TGpNX3hnZjlReFZIWGctRkh5YldOdw?oc=5",
-      "title": "Xperia 1 VIII（XQ-GE44） 購入 | Xperia™ スマートフォン（SIMフリー） - ソニーストア",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sZ3ZhMWdaSmZZUk5tWFowaV96cHVJSFN0dEdSVE5pUFhtQXZEZGdTU3djWG1oU25uem4xNGlxTzdsdFp0UV9KZS1ERDVaeEh4ZFpUSDNYd2xnSUREUGJ6N09XNmF2TGpNX3hnZjlReFZIWGctRkh5YldOdw?oc=5",
-      "pubDate": "Wed, 13 May 2026 02:14:31 GMT",
-      "timestamp": 1778638471.0,
-      "description": "Xperia 1 VIII（XQ-GE44） 購入 | Xperia™ スマートフォン（SIMフリー）&nbsp;&nbsp;ソニーストア",
-      "feedId": "product",
-      "feedName": "製品ニュース"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43YjZhcl9MNWdQN0NnbXBZbUJrZjNxbTlkbU13ZTRjX1JUWVJveXJ1UVZ5UmhVNkdjYnZXUl9SOVEzWXBwNUc1T25yZE53LTFtUEZQanVjQ210Zw?oc=5",
@@ -162,16 +152,6 @@
       "feedName": "サポート・全般"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LQ3hXNXVacHB6bmZ1SUlPelowV2x5VGNReGpsc0gwR2VNVmVwS0tMdHJZbGpVWEZzNGZRVGFKaGZvVHFvSUJZMFRTS2JJMkEzLTAzb3Y1MF9JVjZqcERBdEVMYm4zeUxHU1pma1R3?oc=5",
-      "title": "ILME-FX30 本体ソフトウェアアップデート Ver. 6.01 - ソニーストア",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LQ3hXNXVacHB6bmZ1SUlPelowV2x5VGNReGpsc0gwR2VNVmVwS0tMdHJZbGpVWEZzNGZRVGFKaGZvVHFvSUJZMFRTS2JJMkEzLTAzb3Y1MF9JVjZqcERBdEVMYm4zeUxHU1pma1R3?oc=5",
-      "pubDate": "Wed, 18 Mar 2026 05:19:15 GMT",
-      "timestamp": 1773811155.0,
-      "description": "ILME-FX30 本体ソフトウェアアップデート Ver. 6.01&nbsp;&nbsp;ソニーストア",
-      "feedId": "support",
-      "feedName": "サポート・全般"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tTHhFb21VanNTS3k1MVhZODhlMkcyR1NMUXRKMW5pU3dIYVo4eGowZHFwdXhpb1ZUZmh6NV8ybEdFR3JYMUZoTVZwVmh0X0szdzN1Q1JUT0V1SDJ0Z181d2ZKSDl3V3lDZkhaRzVB?oc=5",
       "title": "SEL600F40GM レンズ 本体ソフトウェアアップデート Ver. 02 - ソニーストア",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tTHhFb21VanNTS3k1MVhZODhlMkcyR1NMUXRKMW5pU3dIYVo4eGowZHFwdXhpb1ZUZmh6NV8ybEdFR3JYMUZoTVZwVmh0X0szdzN1Q1JUT0V1SDJ0Z181d2ZKSDl3V3lDZkhaRzVB?oc=5",
@@ -188,16 +168,6 @@
       "pubDate": "Wed, 04 Mar 2026 08:24:17 GMT",
       "timestamp": 1772612657.0,
       "description": "ソニー製品のドライバーとソフトウェアのアップデート&nbsp;&nbsp;ソニーストア",
-      "feedId": "support",
-      "feedName": "サポート・全般"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOTMwRmxjcEpQY25QU3dCLS1xLTQ2LWFBVlpMajVwMnAtSXg2N0FWNEZ6eVhUTlh0Z3YtSzdFOTZlaVhyYTRRRjgxZWd0M0dUVGZCTWowU0RBU0x1TFo3Ym01QWcyMWV3SVFFeUk3N1lYYXZ0U3RCTHdfRGtkRzV6LXl1UWlqQS05SmdJd3pIZGRDUllrLVBzZm43UkttaEw5MWxDb1otUU1YV19BWkQ2RmdrVUM?oc=5",
-      "title": "サウンドバー／サラウンドスピーカー - ソニーストア",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOTMwRmxjcEpQY25QU3dCLS1xLTQ2LWFBVlpMajVwMnAtSXg2N0FWNEZ6eVhUTlh0Z3YtSzdFOTZlaVhyYTRRRjgxZWd0M0dUVGZCTWowU0RBU0x1TFo3Ym01QWcyMWV3SVFFeUk3N1lYYXZ0U3RCTHdfRGtkRzV6LXl1UWlqQS05SmdJd3pIZGRDUllrLVBzZm43UkttaEw5MWxDb1otUU1YV19BWkQ2RmdrVUM?oc=5",
-      "pubDate": "Wed, 04 Mar 2026 07:29:25 GMT",
-      "timestamp": 1772609365.0,
-      "description": "サウンドバー／サラウンドスピーカー&nbsp;&nbsp;ソニーストア",
       "feedId": "support",
       "feedName": "サポート・全般"
     },
@@ -302,6 +272,16 @@
       "feedName": "ストア・イベント"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtcWZVX1lHQll1YUxfSG9kVnZUS2lpTkVpUWhoaWlFYlNJa0pwVFZqWGlyRWdPYnV0MlNWTGVucm9adVZWM1FsT3JRajI0TTVEcnozSGx2aGw4LVFPNjhIWDdkbDhIR1VIRG04VDBR?oc=5",
+      "title": "Androidのソフトウェアアップデートを行う方法は？ - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtcWZVX1lHQll1YUxfSG9kVnZUS2lpTkVpUWhoaWlFYlNJa0pwVFZqWGlyRWdPYnV0MlNWTGVucm9adVZWM1FsT3JRajI0TTVEcnozSGx2aGw4LVFPNjhIWDdkbDhIR1VIRG04VDBR?oc=5",
+      "pubDate": "Tue, 11 Mar 2025 07:00:00 GMT",
+      "timestamp": 1741676400.0,
+      "description": "Androidのソフトウェアアップデートを行う方法は？&nbsp;&nbsp;ソニーストア",
+      "feedId": "support",
+      "feedName": "サポート・全般"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xSWJ3Wk80UDJtbGFOYThaZ05jM3lPRFhFcnM2cmJ6RzJJbUJDT0VrZmp2R24tZnc0czVqQUlBb3dBNGJ1SkdPdmFPQ0NFMnY0SGJMVVBETlZYMXQ3eldJQWpTWU5YRWsxUGJ0X2Q2dw?oc=5",
       "title": "アップデート情報 - ソニーストア",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xSWJ3Wk80UDJtbGFOYThaZ05jM3lPRFhFcnM2cmJ6RzJJbUJDT0VrZmp2R24tZnc0czVqQUlBb3dBNGJ1SkdPdmFPQ0NFMnY0SGJMVVBETlZYMXQ3eldJQWpTWU5YRWsxUGJ0X2Q2dw?oc=5",
@@ -372,6 +352,16 @@
       "feedName": "カメラ更新"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBtdHBINjlpSmN6M2YxVXVPa0dGWnRNb2R0b1hMQk1wcUNkeWF5bHYxNGtGakIwNWtIR2ZWZjA3ODhGdDZyNmUtQnlNZkZwSENTQldBSjFFQ3RhZXgzbVpub05OQ3pZaTZWX1ZHaHRXZWgwRURRaThRUA?oc=5",
+      "title": "ソフトウェアアップデートについて | 2021 | 使いかたマニュアル | ブルーレイディスク / DVDレコーダー | サポート・お問い合わせ - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBtdHBINjlpSmN6M2YxVXVPa0dGWnRNb2R0b1hMQk1wcUNkeWF5bHYxNGtGakIwNWtIR2ZWZjA3ODhGdDZyNmUtQnlNZkZwSENTQldBSjFFQ3RhZXgzbVpub05OQ3pZaTZWX1ZHaHRXZWgwRURRaThRUA?oc=5",
+      "pubDate": "Thu, 29 Apr 2021 15:25:37 GMT",
+      "timestamp": 1619709937.0,
+      "description": "ソフトウェアアップデートについて | 2021 | 使いかたマニュアル | ブルーレイディスク / DVDレコーダー | サポート・お問い合わせ&nbsp;&nbsp;ソニーストア",
+      "feedId": "camera_update",
+      "feedName": "カメラ更新"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81WHlfVks1T2dZU29vUTlSdzA1R2tzRElDNWQ2Y1BPUGpZdFhoSEhjM1JZWTJ0cjRYWmxPdVVWLWp1cFR2cjRIdFZDc0dGQ0kxak5Iag?oc=5",
       "title": "社会福祉法人 明日へ向かって 様 - aibo",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81WHlfVks1T2dZU29vUTlSdzA1R2tzRElDNWQ2Y1BPUGpZdFhoSEhjM1JZWTJ0cjRYWmxPdVVWLWp1cFR2cjRIdFZDc0dGQ0kxak5Iag?oc=5",
@@ -428,6 +418,16 @@
       "pubDate": "Sat, 10 Mar 2018 10:15:03 GMT",
       "timestamp": 1520676903.0,
       "description": "本体アップデート情報 | ブルーレイディスク / DVDレコーダー | サポート・お問い合わせ&nbsp;&nbsp;ソニーストア",
+      "feedId": "camera_update",
+      "feedName": "カメラ更新"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nd1J3N3lkV3lzeGxfS010OUk0YzRuVk9HOEd5S1ptbGZsM1I5anA2WVFDcjV2ZnJLTFg4cEROY1RyRGJvSWVfRF9YLW94My1hZndDTkp1Y0h3Y2ZhdGMtOUFTMWxxYjJpZWV3SFgzY1ZIM1V2ZWNMWEpHMA?oc=5",
+      "title": "α700(DSLR-A700) ファームウェアアップデート - ソニーストア",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nd1J3N3lkV3lzeGxfS010OUk0YzRuVk9HOEd5S1ptbGZsM1I5anA2WVFDcjV2ZnJLTFg4cEROY1RyRGJvSWVfRF9YLW94My1hZndDTkp1Y0h3Y2ZhdGMtOUFTMWxxYjJpZWV3SFgzY1ZIM1V2ZWNMWEpHMA?oc=5",
+      "pubDate": "Thu, 08 Mar 2018 02:29:47 GMT",
+      "timestamp": 1520476187.0,
+      "description": "α700(DSLR-A700) ファームウェアアップデート&nbsp;&nbsp;ソニーストア",
       "feedId": "camera_update",
       "feedName": "カメラ更新"
     },
